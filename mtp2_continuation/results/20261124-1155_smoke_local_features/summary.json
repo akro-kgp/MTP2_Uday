@@ -1,0 +1,98 @@
+{
+  "forecast_overall": {
+    "gbm": {
+      "rmse": 0.24887,
+      "mae": 0.17651,
+      "dir_acc": 0.5058,
+      "r2_oos_vs_zero": -0.00304,
+      "n": 5000,
+      "pinball": 0.05821,
+      "coverage80": 0.7904
+    },
+    "lstm": {
+      "rmse": 0.24865,
+      "mae": 0.17649,
+      "dir_acc": 0.5074,
+      "r2_oos_vs_zero": -0.00124,
+      "n": 5000,
+      "pinball": 0.0586,
+      "coverage80": 0.7334
+    },
+    "naive": {
+      "rmse": 0.24849,
+      "mae": 0.17633,
+      "dir_acc": 0.0,
+      "r2_oos_vs_zero": 0.0,
+      "n": 5000,
+      "pinball": 0.06014,
+      "coverage80": 0.9022
+    },
+    "ou": {
+      "rmse": 0.26131,
+      "mae": 0.18851,
+      "dir_acc": 0.5154,
+      "r2_oos_vs_zero": -0.1058,
+      "n": 5000,
+      "pinball": 0.0622,
+      "coverage80": 0.8654
+    }
+  },
+  "trading_full_period": {
+    "naive|R1": {
+      "ann_return": 0.0,
+      "sharpe": 0.0,
+      "max_drawdown": 0.0
+    },
+    "naive|R2": {
+      "ann_return": 0.0,
+      "sharpe": 0.0,
+      "max_drawdown": 0.0
+    },
+    "ou|R1": {
+      "ann_return": 0.0412,
+      "sharpe": 1.835,
+      "max_drawdown": -0.0094
+    },
+    "ou|R2": {
+      "ann_return": 0.0253,
+      "sharpe": 1.7977,
+      "max_drawdown": -0.0065
+    },
+    "gbm|R1": {
+      "ann_return": -0.0259,
+      "sharpe": -1.2735,
+      "max_drawdown": -0.0357
+    },
+    "gbm|R2": {
+      "ann_return": 0.0045,
+      "sharpe": 0.2312,
+      "max_drawdown": -0.0186
+    },
+    "lstm|R1": {
+      "ann_return": 0.0283,
+      "sharpe": 1.3423,
+      "max_drawdown": -0.0126
+    },
+    "lstm|R2": {
+      "ann_return": 0.0119,
+      "sharpe": 0.7844,
+      "max_drawdown": -0.0067
+    },
+    "zrule_1.5": {
+      "ann_return": 0.0143,
+      "sharpe": 0.6262,
+      "max_drawdown": -0.0097
+    },
+    "copula_mpi": {
+      "ann_return": 0.0081,
+      "sharpe": 0.4051,
+      "max_drawdown": -0.0217
+    },
+    "SPY": {
+      "ann_return": -0.1824,
+      "sharpe": -0.7096,
+      "max_drawdown": -0.245
+    }
+  },
+  "runtime_sec": 6
+}

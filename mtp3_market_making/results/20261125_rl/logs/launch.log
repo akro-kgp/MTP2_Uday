@@ -1,0 +1,7 @@
+worker 0: [('R0_paper_S0', 0), ('R6_hand_mm', 0), ('R3_hand', 1), ('R0_paper_S0', 2), ('R6_hand_mm', 2)]
+worker 1: [('R1_paper_S1', 0), ('R7_residual', 0), ('R4_dir', 1), ('R1_paper_S1', 2), ('R7_residual', 2)]
+worker 2: [('R2_agent', 0), ('R8_paper_reward', 0), ('R5_mm', 1), ('R2_agent', 2), ('R8_paper_reward', 2)]
+worker 3: [('R3_hand', 0), ('R0_paper_S0', 1), ('R6_hand_mm', 1), ('R3_hand', 2)]
+worker 4: [('R4_dir', 0), ('R1_paper_S1', 1), ('R7_residual', 1), ('R4_dir', 2)]
+worker 5: [('R5_mm', 0), ('R2_agent', 1), ('R8_paper_reward', 1), ('R5_mm', 2)]
+exit codes: [0, 0, 0, 0, 0, 0]

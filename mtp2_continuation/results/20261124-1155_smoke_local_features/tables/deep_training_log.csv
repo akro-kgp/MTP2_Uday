@@ -1,0 +1,2 @@
+year,model,seed,epochs,val_pinball_scaled
+2022,lstm,0,3,0.16709288954734802

@@ -1,0 +1,34 @@
+== 2022: 20 pairs | train (11800, 40, 6) val (2500, 40, 6) test (5020, 40, 6) | 0s
+   arima done (29s)
+   gbm done (30s)
+    lstm seed=0 epochs=3 best_val_pinball=0.1669 (1s)
+    tcn seed=0 epochs=3 best_val_pinball=0.1685 (6s)
+    transformer seed=0 epochs=3 best_val_pinball=0.1699 (13s)
+   2022 complete (54s)
+DONE in 56s -> C:\Users\arkak\OneDrive - iitkgp.ac.in\Desktop\Uday_MTP\mtp2_continuation\results\20261124-1044_forecasting_h1_quick
+         model    rmse     mae  dir_acc  r2_oos_vs_zero     n  pinball  coverage80
+3        naive  0.2485  0.1763   0.0000          0.0000  5000   0.0601      0.9022
+2         lstm  0.2529  0.1805   0.5168         -0.0357  5000   0.0598      0.7352
+6  transformer  0.2532  0.1808   0.5160         -0.0381  5000   0.0603      0.8234
+1          gbm  0.2560  0.1836   0.5156         -0.0612  5000   0.0600      0.7864
+5          tcn  0.2594  0.1866   0.5070         -0.0899  5000   0.0631      0.8434
+0        arima  0.2600  0.1876   0.5138         -0.0944  5000   0.0619      0.8662
+4           ou  0.2613  0.1885   0.5154         -0.1058  5000   0.0622      0.8654
+                ann_return  ann_vol  sharpe  max_drawdown
+gbm|R2               0.041    0.017   2.296        -0.007
+ou|R1                0.041    0.022   1.835        -0.009
+arima|R1             0.045    0.025   1.798        -0.014
+ou|R2                0.025    0.014   1.798        -0.007
+tcn|R2               0.026    0.016   1.605        -0.008
+lstm|R2              0.021    0.014   1.518        -0.007
+arima|R2             0.022    0.015   1.415        -0.008
+transformer|R1       0.032    0.026   1.227        -0.015
+transformer|R2       0.014    0.013   1.062        -0.007
+lstm|R1              0.022    0.026   0.856        -0.011
+zrule_1.5            0.014    0.023   0.626        -0.010
+gbm|R1               0.015    0.025   0.602        -0.012
+copula_mpi           0.008    0.020   0.405        -0.022
+naive|R1             0.000    0.000   0.000         0.000
+naive|R2             0.000    0.000   0.000         0.000
+tcn|R1              -0.014    0.026  -0.512        -0.023
+SPY                 -0.182    0.242  -0.710        -0.245

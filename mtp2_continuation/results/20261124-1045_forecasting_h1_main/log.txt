@@ -1,0 +1,131 @@
+== 2018: 20 pairs | train (11760, 40, 6) val (2500, 40, 6) test (5020, 40, 6) | 0s
+   arima done (32s)
+   gbm done (34s)
+    lstm seed=0 epochs=9 best_val_pinball=0.1989 (3s)
+    lstm seed=1 epochs=19 best_val_pinball=0.1989 (6s)
+    lstm seed=2 epochs=9 best_val_pinball=0.1986 (3s)
+    tcn seed=0 epochs=11 best_val_pinball=0.1994 (24s)
+    tcn seed=1 epochs=18 best_val_pinball=0.2004 (40s)
+    tcn seed=2 epochs=12 best_val_pinball=0.1994 (34s)
+    transformer seed=0 epochs=14 best_val_pinball=0.1985 (90s)
+    transformer seed=1 epochs=17 best_val_pinball=0.1986 (108s)
+    transformer seed=2 epochs=24 best_val_pinball=0.1988 (153s)
+   2018 complete (499s)
+== 2019: 20 pairs | train (11740, 40, 6) val (2500, 40, 6) test (5040, 40, 6) | 500s
+   arima done (537s)
+   gbm done (538s)
+    lstm seed=0 epochs=23 best_val_pinball=0.2499 (7s)
+    lstm seed=1 epochs=35 best_val_pinball=0.2494 (12s)
+    lstm seed=2 epochs=25 best_val_pinball=0.2493 (8s)
+    tcn seed=0 epochs=12 best_val_pinball=0.2501 (27s)
+    tcn seed=1 epochs=12 best_val_pinball=0.2498 (27s)
+    tcn seed=2 epochs=12 best_val_pinball=0.2506 (27s)
+    transformer seed=0 epochs=21 best_val_pinball=0.2486 (131s)
+    transformer seed=1 epochs=16 best_val_pinball=0.2487 (101s)
+    transformer seed=2 epochs=18 best_val_pinball=0.2490 (115s)
+   2019 complete (995s)
+== 2020: 20 pairs | train (11740, 40, 6) val (2500, 40, 6) test (5060, 40, 6) | 996s
+   arima done (1027s)
+   gbm done (1029s)
+    lstm seed=0 epochs=15 best_val_pinball=0.2423 (5s)
+    lstm seed=1 epochs=15 best_val_pinball=0.2426 (5s)
+    lstm seed=2 epochs=10 best_val_pinball=0.2426 (3s)
+    tcn seed=0 epochs=12 best_val_pinball=0.2433 (27s)
+    tcn seed=1 epochs=10 best_val_pinball=0.2421 (22s)
+    tcn seed=2 epochs=10 best_val_pinball=0.2436 (22s)
+    transformer seed=0 epochs=18 best_val_pinball=0.2413 (109s)
+    transformer seed=1 epochs=21 best_val_pinball=0.2422 (134s)
+    transformer seed=2 epochs=23 best_val_pinball=0.2415 (149s)
+   2020 complete (1507s)
+== 2021: 18 pairs | train (10602, 40, 6) val (2250, 40, 6) test (4536, 40, 6) | 1507s
+   arima done (1537s)
+   gbm done (1539s)
+    lstm seed=0 epochs=36 best_val_pinball=0.2262 (10s)
+    lstm seed=1 epochs=21 best_val_pinball=0.2282 (6s)
+    lstm seed=2 epochs=12 best_val_pinball=0.2290 (3s)
+    tcn seed=0 epochs=9 best_val_pinball=0.2288 (18s)
+    tcn seed=1 epochs=12 best_val_pinball=0.2278 (24s)
+    tcn seed=2 epochs=10 best_val_pinball=0.2283 (19s)
+    transformer seed=0 epochs=16 best_val_pinball=0.2268 (88s)
+    transformer seed=1 epochs=17 best_val_pinball=0.2272 (98s)
+    transformer seed=2 epochs=21 best_val_pinball=0.2276 (120s)
+   2021 complete (1928s)
+== 2022: 20 pairs | train (11800, 40, 6) val (2500, 40, 6) test (5020, 40, 6) | 1928s
+   arima done (1963s)
+   gbm done (1965s)
+    lstm seed=0 epochs=29 best_val_pinball=0.1656 (12s)
+    lstm seed=1 epochs=14 best_val_pinball=0.1660 (6s)
+    lstm seed=2 epochs=21 best_val_pinball=0.1657 (9s)
+    tcn seed=0 epochs=15 best_val_pinball=0.1661 (46s)
+    tcn seed=1 epochs=16 best_val_pinball=0.1665 (48s)
+    tcn seed=2 epochs=13 best_val_pinball=0.1665 (29s)
+    transformer seed=0 epochs=21 best_val_pinball=0.1659 (102s)
+    transformer seed=1 epochs=24 best_val_pinball=0.1657 (151s)
+    transformer seed=2 epochs=29 best_val_pinball=0.1652 (185s)
+   2022 complete (2554s)
+== 2023: 20 pairs | train (11780, 40, 6) val (2500, 40, 6) test (5000, 40, 6) | 2555s
+   arima done (2589s)
+   gbm done (2590s)
+    lstm seed=0 epochs=9 best_val_pinball=0.1621 (3s)
+    lstm seed=1 epochs=47 best_val_pinball=0.1602 (15s)
+    lstm seed=2 epochs=30 best_val_pinball=0.1602 (10s)
+    tcn seed=0 epochs=14 best_val_pinball=0.1648 (30s)
+    tcn seed=1 epochs=16 best_val_pinball=0.1644 (35s)
+    tcn seed=2 epochs=12 best_val_pinball=0.1640 (33s)
+    transformer seed=0 epochs=23 best_val_pinball=0.1596 (146s)
+    transformer seed=1 epochs=16 best_val_pinball=0.1610 (102s)
+    transformer seed=2 epochs=29 best_val_pinball=0.1601 (185s)
+   2023 complete (3151s)
+== 2024: 20 pairs | train (11720, 40, 6) val (2500, 40, 6) test (5040, 40, 6) | 3151s
+   arima done (3184s)
+   gbm done (3187s)
+    lstm seed=0 epochs=9 best_val_pinball=0.2005 (3s)
+    lstm seed=1 epochs=22 best_val_pinball=0.2008 (7s)
+    lstm seed=2 epochs=9 best_val_pinball=0.2006 (3s)
+    tcn seed=0 epochs=10 best_val_pinball=0.2014 (22s)
+    tcn seed=1 epochs=11 best_val_pinball=0.2026 (24s)
+    tcn seed=2 epochs=12 best_val_pinball=0.2016 (33s)
+    transformer seed=0 epochs=14 best_val_pinball=0.2016 (91s)
+    transformer seed=1 epochs=23 best_val_pinball=0.2018 (150s)
+    transformer seed=2 epochs=12 best_val_pinball=0.2033 (79s)
+   2024 complete (3601s)
+== 2025: 20 pairs | train (11720, 40, 6) val (2500, 40, 6) test (4980, 40, 6) | 3602s
+   arima done (3638s)
+   gbm done (3640s)
+    lstm seed=0 epochs=19 best_val_pinball=0.2150 (6s)
+    lstm seed=1 epochs=16 best_val_pinball=0.2145 (5s)
+    lstm seed=2 epochs=16 best_val_pinball=0.2147 (5s)
+    tcn seed=0 epochs=9 best_val_pinball=0.2157 (21s)
+    tcn seed=1 epochs=10 best_val_pinball=0.2157 (24s)
+    tcn seed=2 epochs=10 best_val_pinball=0.2159 (23s)
+    transformer seed=0 epochs=17 best_val_pinball=0.2147 (106s)
+    transformer seed=1 epochs=18 best_val_pinball=0.2147 (118s)
+    transformer seed=2 epochs=17 best_val_pinball=0.2149 (105s)
+   2025 complete (4056s)
+DONE in 4075s -> C:\Users\arkak\OneDrive - iitkgp.ac.in\Desktop\Uday_MTP\mtp2_continuation\results\20261124-1045_forecasting_h1_main
+         model    rmse     mae  dir_acc  r2_oos_vs_zero      n  pinball  coverage80
+3        naive  0.3338  0.2055   0.0000          0.0000  39538   0.0723      0.8423
+6  transformer  0.3404  0.2131   0.4995         -0.0399  39538   0.0733      0.7764
+2         lstm  0.3406  0.2143   0.4988         -0.0411  39538   0.0740      0.7482
+1          gbm  0.3439  0.2172   0.5004         -0.0613  39538   0.0729      0.7364
+5          tcn  0.3466  0.2199   0.4973         -0.0781  39538   0.0741      0.7983
+0        arima  0.3611  0.2282   0.4983         -0.1704  39538   0.0783      0.8048
+4           ou  0.3677  0.2332   0.4973         -0.2129  39538   0.0799      0.7980
+                ann_return  ann_vol  sharpe  max_drawdown
+SPY                  0.144    0.195   0.787        -0.337
+copula_mpi           0.013    0.029   0.478        -0.048
+zrule_1.5            0.003    0.037   0.107        -0.127
+gbm|R2               0.001    0.031   0.062        -0.121
+transformer|R2      -0.000    0.031   0.010        -0.117
+naive|R1             0.000    0.000   0.000         0.000
+naive|R2             0.000    0.000   0.000         0.000
+tcn|R2              -0.002    0.031  -0.045        -0.121
+arima|R1            -0.003    0.046  -0.050        -0.130
+lstm|R2             -0.003    0.031  -0.078        -0.120
+ou|R1               -0.006    0.048  -0.099        -0.127
+transformer|R1      -0.007    0.048  -0.114        -0.126
+lstm|R1             -0.008    0.048  -0.137        -0.132
+arima|R2            -0.005    0.031  -0.157        -0.117
+ou|R2               -0.007    0.031  -0.205        -0.122
+tcn|R1              -0.017    0.044  -0.361        -0.162
+gbm|R1              -0.023    0.045  -0.509        -0.176

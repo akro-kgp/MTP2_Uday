@@ -1,0 +1,43 @@
+{
+  "q": 0.01,
+  "max_lots": 10,
+  "ep_len": 2400,
+  "markout_h": 40,
+  "gammas": [
+    1e-06,
+    1e-05,
+    0.0001,
+    0.001,
+    0.01,
+    0.1
+  ],
+  "sym_offsets": [
+    1,
+    5,
+    20,
+    50,
+    100
+  ],
+  "scenarios": {
+    "S0_paper_optimistic_nofee": {
+      "mode": 0,
+      "maker_bp": 0.0,
+      "taker_bp": 0.0
+    },
+    "S1_queue_nofee": {
+      "mode": 1,
+      "maker_bp": 0.0,
+      "taker_bp": 0.0
+    },
+    "S2_queue_rebate": {
+      "mode": 1,
+      "maker_bp": -0.5,
+      "taker_bp": 4.0
+    },
+    "S3_queue_retail": {
+      "mode": 1,
+      "maker_bp": 2.0,
+      "taker_bp": 5.0
+    }
+  }
+}

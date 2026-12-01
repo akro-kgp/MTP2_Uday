@@ -1,0 +1,47 @@
+
+######## running cell_1_setup_and_download.py ########
+platform: local | outputs -> C:\Users\arkak\mtp3_data
+device: cpu 
+[     0s] skip book_snapshot_25_2025-12-01.csv.gz: day already preprocessed
+[     0s] skip trades_2025-12-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-01-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-01-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-02-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-02-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-03-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-03-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-04-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-04-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-05-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-05-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-06-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-06-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-07-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-07-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-08-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-08-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-09-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-09-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-10-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-10-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-11-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-11-01.csv.gz: day already preprocessed
+download done; 1.234449063 GB
+######## cell_1_setup_and_download.py finished in 2s ########
+
+######## running cell_7_signals_and_store.py ########
+alpha_hat ridge: train R2 = 0.0187 on 420000 samples
+store: 2025-12-01 done (308s)
+store: 2026-01-01 done (613s)
+store: 2026-02-01 done (920s)
+store: 2026-03-01 done (1225s)
+store: 2026-04-01 done (1531s)
+store: 2026-05-01 done (1836s)
+store: 2026-06-01 done (2142s)
+store: 2026-07-01 done (2447s)
+store: 2026-08-01 done (2761s)
+store: 2026-09-01 done (3074s)
+store: 2026-10-01 done (3391s)
+store: 2026-11-01 done (3700s)
+store ready: C:\Users\arkak\mtp3_data\store
+######## cell_7_signals_and_store.py finished in 3702s ########

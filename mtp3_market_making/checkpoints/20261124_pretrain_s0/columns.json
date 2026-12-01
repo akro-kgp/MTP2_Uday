@@ -1,0 +1,43 @@
+{
+  "feat_names": [
+    "spread_tk",
+    "qimb1",
+    "dimb5",
+    "dimb10",
+    "micro_off_tk",
+    "ofi_4",
+    "ofi_20",
+    "ofi_120",
+    "tfi_4",
+    "tfi_20",
+    "tfi_120",
+    "ret_4",
+    "ret_20",
+    "ret_120",
+    "rv_20",
+    "rv_120",
+    "rv_480",
+    "rsi_1200",
+    "rsi_2400",
+    "rsi_7200",
+    "ntr_20",
+    "depth_b10",
+    "depth_a10"
+  ],
+  "fill_cols": [
+    "fill_bid_0",
+    "fill_bid_2",
+    "fill_bid_5",
+    "fill_bid_10",
+    "fill_bid_20",
+    "fill_bid_50",
+    "fill_bid_100",
+    "fill_ask_0",
+    "fill_ask_2",
+    "fill_ask_5",
+    "fill_ask_10",
+    "fill_ask_20",
+    "fill_ask_50",
+    "fill_ask_100"
+  ]
+}

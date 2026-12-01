@@ -1,0 +1,58 @@
+
+######## running cell_1_setup_and_download.py ########
+platform: local | outputs -> C:\Users\arkak\mtp3_data
+device: cpu 
+[     0s] skip book_snapshot_25_2025-12-01.csv.gz: day already preprocessed
+[     0s] skip trades_2025-12-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-01-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-01-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-02-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-02-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-03-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-03-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-04-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-04-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-05-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-05-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-06-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-06-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-07-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-07-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-08-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-08-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-09-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-09-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-10-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-10-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-11-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-11-01.csv.gz: day already preprocessed
+download done; 1.234449063 GB
+######## cell_1_setup_and_download.py finished in 2s ########
+
+######## running cell_6_simulator_baselines.py ########
+calibration (0s): sigma=27.883 ticks/step, A=0.0739/step, kappa=0.0191/tick, log-linear fit R2=0.996
+######## cell_6_simulator_baselines.py finished in 0s ########
+
+######## running cell_8_rl.py ########
+  benchmarks val S0_paper_optimistic_nofee done (10s)
+  benchmarks val S1_queue_nofee done (23s)
+  benchmarks val S2_queue_rebate done (36s)
+  benchmarks val S3_queue_retail done (49s)
+  benchmarks test S0_paper_optimistic_nofee done (60s)
+  benchmarks test S1_queue_nofee done (80s)
+  benchmarks test S2_queue_rebate done (99s)
+  benchmarks test S3_queue_retail done (120s)
+                 scenario family            chosen  val_sharpe_ep  val_pnl_mean
+S0_paper_optimistic_nofee     AS           AS_g0.1      -0.152922     -0.002391
+S0_paper_optimistic_nofee   GLFT         GLFT_g0.1      -0.248956     -0.060658
+S0_paper_optimistic_nofee ASskew ASskew_g0.0001_b4       0.983916      2.399178
+           S1_queue_nofee     AS           AS_g0.1      -0.152922     -0.002391
+           S1_queue_nofee   GLFT         GLFT_g0.1      -0.293959     -0.107423
+           S1_queue_nofee ASskew    ASskew_g0.1_b2      -0.115017     -0.001402
+          S2_queue_rebate     AS           AS_g0.1      -0.220387     -0.012587
+          S2_queue_rebate   GLFT         GLFT_g0.1      -0.202496     -0.051995
+          S2_queue_rebate ASskew    ASskew_g0.1_b1      -0.177525     -0.008346
+          S3_queue_retail     AS           AS_g0.1      -0.233778     -0.024051
+          S3_queue_retail   GLFT         GLFT_g0.1      -0.367016     -0.335826
+          S3_queue_retail ASskew    ASskew_g0.1_b1      -0.180268     -0.015002
+######## cell_8_rl.py finished in 122s ########

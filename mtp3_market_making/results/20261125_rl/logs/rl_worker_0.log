@@ -1,0 +1,92 @@
+
+######## running cell_1_setup_and_download.py ########
+platform: local | outputs -> C:\Users\arkak\mtp3_data
+device: cpu 
+[     0s] skip book_snapshot_25_2025-12-01.csv.gz: day already preprocessed
+[     0s] skip trades_2025-12-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-01-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-01-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-02-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-02-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-03-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-03-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-04-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-04-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-05-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-05-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-06-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-06-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-07-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-07-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-08-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-08-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-09-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-09-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-10-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-10-01.csv.gz: day already preprocessed
+[     0s] skip book_snapshot_25_2026-11-01.csv.gz: day already preprocessed
+[     0s] skip trades_2026-11-01.csv.gz: day already preprocessed
+download done; 1.234449063 GB
+######## cell_1_setup_and_download.py finished in 2s ########
+
+######## running cell_6_simulator_baselines.py ########
+calibration (0s): sigma=27.883 ticks/step, A=0.0739/step, kappa=0.0191/tick, log-linear fit R2=0.996
+######## cell_6_simulator_baselines.py finished in 0s ########
+
+######## running cell_8_rl.py ########
+[R0_paper_S0 s0]   500,000 steps  val PnL/ep $  -0.166  fills/ep     5.8  (112s)
+[R0_paper_S0 s0] 1,000,000 steps  val PnL/ep $  -0.244  fills/ep    17.2  (219s)
+[R0_paper_S0 s0] 1,500,000 steps  val PnL/ep $  -0.152  fills/ep    58.3  (325s)
+[R0_paper_S0 s0] 2,000,000 steps  val PnL/ep $  -0.125  fills/ep    31.6  (430s)
+[R0_paper_S0 s0] 2,500,000 steps  val PnL/ep $  -0.126  fills/ep    45.2  (534s)
+[R0_paper_S0 s0] 3,000,000 steps  val PnL/ep $  -0.019  fills/ep    76.1  (642s)
+                 scenario  pnl_mean  pnl_se  fills_per_ep  map_lots  markout_bps
+S0_paper_optimistic_nofee   -0.3868  0.0863       68.3821    1.5502      -0.1648
+           S1_queue_nofee   -0.5064  0.0459        6.4788    0.4895      -0.8450
+          S2_queue_rebate   -0.4717  0.0475        6.4788    0.4895      -0.8450
+          S3_queue_retail   -1.8312  0.0800        6.4788    0.4895      -0.8450
+[R6_hand_mm s0]   500,000 steps  val PnL/ep $   0.015  fills/ep     7.8  (103s)
+[R6_hand_mm s0] 1,000,000 steps  val PnL/ep $  -0.351  fills/ep    12.8  (206s)
+[R6_hand_mm s0] 1,500,000 steps  val PnL/ep $  -0.455  fills/ep    14.0  (308s)
+[R6_hand_mm s0] 2,000,000 steps  val PnL/ep $  -0.341  fills/ep    13.9  (410s)
+[R6_hand_mm s0] 2,500,000 steps  val PnL/ep $  -0.239  fills/ep    14.5  (513s)
+[R6_hand_mm s0] 3,000,000 steps  val PnL/ep $  -0.430  fills/ep    15.5  (617s)
+                 scenario  pnl_mean  pnl_se  fills_per_ep  map_lots  markout_bps
+S0_paper_optimistic_nofee   -0.1280  0.3748       20.8113    4.7167      -0.3178
+           S1_queue_nofee   -0.4151  0.2888       10.0708    2.3568      -0.9060
+          S2_queue_rebate   -1.2962  0.2970       10.0708    2.3568      -0.9060
+          S3_queue_retail   -3.6461  0.3183       10.0708    2.3568      -0.9060
+[R3_hand s1]   500,000 steps  val PnL/ep $  -1.603  fills/ep    27.8  (95s)
+[R3_hand s1] 1,000,000 steps  val PnL/ep $  -2.285  fills/ep    37.7  (189s)
+[R3_hand s1] 1,500,000 steps  val PnL/ep $  -0.938  fills/ep    17.9  (284s)
+[R3_hand s1] 2,000,000 steps  val PnL/ep $  -1.097  fills/ep    18.7  (380s)
+[R3_hand s1] 2,500,000 steps  val PnL/ep $  -1.177  fills/ep    15.3  (475s)
+[R3_hand s1] 3,000,000 steps  val PnL/ep $  -1.014  fills/ep    16.2  (573s)
+                 scenario  pnl_mean  pnl_se  fills_per_ep  map_lots  markout_bps
+S0_paper_optimistic_nofee   -0.8505  0.4587       25.9552    9.2787      -0.4748
+           S1_queue_nofee   -1.5244  0.4257       20.0142    7.3151      -0.9367
+          S2_queue_rebate   -3.6214  0.4283       20.0142    7.3151      -0.9367
+          S3_queue_retail   -8.3266  0.4620       20.0142    7.3151      -0.9367
+[R0_paper_S0 s2]   500,000 steps  val PnL/ep $  -0.368  fills/ep   176.0  (120s)
+[R0_paper_S0 s2] 1,000,000 steps  val PnL/ep $  -0.147  fills/ep   140.8  (230s)
+[R0_paper_S0 s2] 1,500,000 steps  val PnL/ep $  -0.098  fills/ep   117.0  (334s)
+[R0_paper_S0 s2] 2,000,000 steps  val PnL/ep $  -0.143  fills/ep    99.4  (451s)
+[R0_paper_S0 s2] 2,500,000 steps  val PnL/ep $  -0.137  fills/ep    82.0  (566s)
+[R0_paper_S0 s2] 3,000,000 steps  val PnL/ep $  -0.078  fills/ep    50.9  (655s)
+                 scenario  pnl_mean  pnl_se  fills_per_ep  map_lots  markout_bps
+S0_paper_optimistic_nofee   -0.2206  0.0323       46.2642    0.2036      -0.1689
+           S1_queue_nofee   -0.3164  0.0452        4.5401    0.3017      -0.8488
+          S2_queue_rebate   -0.2827  0.0400        4.5401    0.3017      -0.8488
+          S3_queue_retail   -1.2357  0.1018        4.5401    0.3017      -0.8488
+[R6_hand_mm s2]   500,000 steps  val PnL/ep $  -1.156  fills/ep    10.6  (84s)
+[R6_hand_mm s2] 1,000,000 steps  val PnL/ep $  -1.154  fills/ep    12.4  (159s)
+[R6_hand_mm s2] 1,500,000 steps  val PnL/ep $  -0.889  fills/ep    12.1  (235s)
+[R6_hand_mm s2] 2,000,000 steps  val PnL/ep $  -0.903  fills/ep    11.2  (311s)
+[R6_hand_mm s2] 2,500,000 steps  val PnL/ep $  -1.135  fills/ep    12.4  (386s)
+[R6_hand_mm s2] 3,000,000 steps  val PnL/ep $  -0.607  fills/ep     9.5  (462s)
+                 scenario  pnl_mean  pnl_se  fills_per_ep  map_lots  markout_bps
+S0_paper_optimistic_nofee    0.7458  0.4771       99.3231    8.2570       0.0951
+           S1_queue_nofee   -0.7038  0.1860       11.7972    2.1192      -1.0313
+          S2_queue_rebate   -1.2705  0.1952       11.7972    2.1192      -1.0313
+          S3_queue_retail   -3.9012  0.2182       11.7972    2.1192      -1.0313
+######## cell_8_rl.py finished in 3055s ########
